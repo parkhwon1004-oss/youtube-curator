@@ -1,0 +1,5 @@
+
+streamlit
+yt-dlp
+openai-whisper
+git+https://github.com/ssut/py-hanspell.git
